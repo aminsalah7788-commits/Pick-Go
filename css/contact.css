@@ -1,0 +1,120 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+ul li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+:root {
+  --color-primary: #fbbf24;
+  --color-secondary: #363e58;
+  --color-background: #f9fafb;
+  --color-text: #374151;
+  --color-accent: #ef4444;
+  --color-plus: #ded9d6;
+}
+.containerCotact {
+  width: 90%;
+  margin: auto;
+  padding: 25px;
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.ContinerTitle {
+  display: flex;
+  justify-content: center;
+  color: var(--color-text);
+  margin-bottom: 40px;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 5px;
+  color: var(--color-accent);
+}
+.desc {
+  opacity: 0.3;
+  color: var(--color-text);
+  opacity: 0.7;
+  font-style: italic;
+}
+
+.cardsinfo {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.infoCard {
+  width: 32%;
+  background-color: var(--color-plus);
+  height: 200px;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.4s;
+  border: 1px solid var(--color-secondary);
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.infoCard p {
+  color: var(--color-text);
+}
+
+.infoCard:hover {
+  background-color: var(--color-primary);
+  transform: translateY(-10px);
+  cursor: pointer;
+}
+
+.icon {
+  color: var(--color-accent);
+  font-size: 40px;
+}
+
+.lastContiner {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+
+  margin: auto;
+}
+
+.map {
+  width: 49%;
+}
+.map iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 0;
+}
+
+.imge {
+  width: 49%;
+}
+
+img {
+  object-fit: cover;
+  width: 100%;
+  align-items: center;
+}
+
+.parent {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}

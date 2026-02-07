@@ -1,0 +1,406 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+ul li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+:root {
+  --color-primary: #fbbf24;
+  --color-secondary: #363e58;
+  --color-background: #f9fafb;
+  --color-text: #374151;
+  --color-accent: #ef4444;
+  --color-plus: #ded9d6;
+}
+
+.container {
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.navbar {
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 2px 6px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+}
+
+.andlogo {
+  color: var(--color-secondary);
+}
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: var(--color-background);
+
+  border-radius: 8px;
+}
+
+.navbar .container .logo {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.navbar .container .logo .wellcoming {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--color-plus);
+  border-radius: 20px;
+  padding: 5px 10px;
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 2px 6px;
+}
+.navbar .container .logo .wellcoming i {
+  color: var(--color-background);
+  font-size: 20px;
+  background-color: var(--color-secondary);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 2px 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar .container .logo h4 {
+  color: var(--color-secondary);
+  font-size: 16px;
+}
+
+.navbar .container .logo h4 span {
+  color: var(--color-accent);
+  margin-left: 5px;
+  font-weight: bold;
+}
+.navbar .container .logo h1 {
+  color: var(--color-primary);
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.navbar .container ul {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.navbar .container ul li {
+  list-style: none;
+}
+
+.navbar .container ul li a {
+  color: var(--color-text);
+  font-size: 18px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navbar .container ul li a:hover {
+  color: var(--color-primary);
+}
+
+.cart {
+  position: relative;
+}
+
+.car-shoping {
+  color: var(--color-secondary);
+  position: relative;
+  transition: color 0.3s ease;
+  cursor: pointer;
+  font-size: 30px;
+}
+
+.cart .car-shoping .cartcount {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  top: -15px;
+  right: -15px;
+  border-radius: 50%;
+  text-align: center;
+  background-color: var(--color-accent);
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  transition: height 0.3s ease;
+}
+
+.cart .showcart {
+  display: flex;
+  position: absolute;
+  padding: 10px;
+  background-color: var(--color-background);
+  top: 10px;
+  right: 0;
+  width: 350px;
+  max-height: 300px;
+  flex-direction: column;
+  border: 3px solid var(--color-plus);
+  border-radius: 20px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-10px);
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+  overflow-y: auto;
+  z-index: -1;
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 2px 6px;
+}
+
+.cart .showcart.cartActive {
+  transform: translateY(40px);
+  opacity: 1;
+  pointer-events: auto;
+  z-index: 10;
+
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease,
+    visibility 0s;
+}
+
+.cart .showcart .cartbox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 5px;
+  box-shadow:
+    rgba(6, 24, 44, 0.4) 0px 0px 0px 2px,
+    rgba(6, 24, 44, 0.65) 0px 4px 6px -1px,
+    rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+}
+.viewcart {
+  border: none;
+  background-color: var(--color-secondary);
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.viewcart:hover {
+  background-color: var(--color-accent);
+}
+
+.cart .showcart .cartbox .counter {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.cart .showcart .cartbox .counter button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--color-text);
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 2px 6px;
+  cursor: pointer;
+  border: 2px solid var(--color-secondary);
+}
+
+.cart .showcart .cartbox .counter button:hover {
+  background-color: var(--color-accent);
+  color: var(--color-background);
+  border: none;
+}
+.empty {
+  color: var(--color-plus);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--color-accent);
+  padding: 10px;
+}
+
+.cart .showcart .cartbox .counter p {
+  font-size: 18px;
+}
+.cart .showcart .cartbox .photo {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.cart .showcart .cartbox .photo span {
+  display: block;
+  color: var(--color-primary);
+  font-size: 16px;
+  font-weight: bold;
+  width: 100px;
+}
+.cart .showcart .cartbox .photo img {
+  width: 100%;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.user-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.user-content .Auth {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.user-content .log,
+.user-content .reg,
+.user-content .logout {
+  padding: 10px 20px;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+.user-content .log,
+.user-content .reg {
+  background-color: var(--color-primary);
+}
+
+.logout {
+  background-color: var(--color-accent);
+}
+
+.log a,
+.reg a {
+  color: white;
+  font-weight: bold;
+}
+.user-content i {
+  transition: 0.5s ease;
+  cursor: pointer;
+}
+.user-content .car-shoping:hover {
+  color: var(--color-accent);
+}
+
+.log:hover,
+.reg:hover,
+.logout:hover {
+  background-color: var(--color-secondary);
+  color: white;
+}
+body {
+  background-color: var(--color-background);
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.about-container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+  padding: 25px;
+}
+
+.small-title {
+  color: var(--color-primary);
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.main-title {
+  color: var(--color-secondary);
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  background-color: var(--color-background);
+  height: 500px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s;
+  border: 1px solid var(--color-secondary);
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  color: var(--color-accent);
+  padding: 10px 0;
+}
+
+.card p {
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 22px;
+}
+.card a {
+  margin-top: auto;
+  text-decoration: none;
+  color: var(--color-primary);
+  font-weight: bold;
+}
+
+.card a:hover {
+  color: var(--color-accent);
+}
+
+.image-wrapper {
+  width: 300px;
+  height: 300px;
+  background-color: var(--color-plus);
+  border: 1px solid var(--color-secondary);
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 2px 6px;
+
+  padding: 5px;
+  overflow: hidden;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.image-wrapper img {
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}

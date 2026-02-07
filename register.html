@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="./css/RegandLogin.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/notyf/notyf.min.css"
+    />
+  </head>
+  <body>
+    <div class="backtohome">
+      <a href="index.html"><i class="fa-solid fa-house"></i> Back To Home</a>
+    </div>
+    <div class="card">
+      <div class="left">
+        <div class="img">
+          <img src="./Images/register.jpg" alt="" />
+        </div>
+        <div class="logo">
+          <h1>Pick<span class="andlogo">&</span>Go</h1>
+          <p>Just Few Stebs to Enter Your World of Shopping.</p>
+        </div>
+      </div>
+
+      <div class="right">
+        <h2>Create Account</h2>
+
+        <form id="registerForm">
+          <div class="field">
+            <input type="text" id="username" placeholder="Username" required />
+          </div>
+
+          <div class="field">
+            <input type="email" id="email" placeholder="Email" required />
+          </div>
+
+          <div class="field">
+            <input
+              type="password"
+              id="password"
+              placeholder="Password"
+              required
+            />
+          </div>
+
+          <button class="btn" type="submit">Register</button>
+        </form>
+
+        <p id="msg"></p>
+
+        <div class="login-link">
+          Already have an account?
+          <a href="login.html">Login here</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/notyf/notyf.min.js"></script>
+    <script src="./js/register.js"></script>
+  </body>
+</html>

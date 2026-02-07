@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="En">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="./css/RegandLogin.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/notyf/notyf.min.css"
+    />
+  </head>
+
+  <div class="backtohome">
+    <a href="index.html"><i class="fa-solid fa-house"></i> Back To Home</a>
+  </div>
+
+  <body>
+    <div class="card">
+      <div class="left login">
+        <div class="img">
+          <img src="./Images/login.jpg" alt="" />
+        </div>
+        <div class="logo">
+          <h1>Pick<span class="andlogo">&</span>Go</h1>
+          <p>Just Few Stebs to Enter Your World of Shopping.</p>
+        </div>
+      </div>
+
+      <div class="right">
+        <h2>Log In</h2>
+
+        <form id="loginform">
+          <div class="field">
+            <input type="email" id="loginEmail" placeholder="Email" required />
+          </div>
+
+          <div class="field">
+            <input
+              type="password"
+              id="loginPassword"
+              placeholder="Password"
+              required
+            />
+          </div>
+
+          <button class="btn" type="submit">Log in</button>
+        </form>
+
+        <p id="msg"></p>
+
+        <div class="login-link">
+          Don't have an account?
+          <a href="register.html">Register here</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/notyf/notyf.min.js"></script>
+    <script src="./js/login.js"></script>
+  </body>
+</html>
